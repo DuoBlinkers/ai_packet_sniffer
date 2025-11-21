@@ -1,0 +1,10 @@
+scapy
+requests
+aiohttp
+fastapi
+uvicorn
+python-dotenv
+pyyaml
+sqlalchemy
+pytest
+
